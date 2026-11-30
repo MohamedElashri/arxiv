@@ -3,5 +3,5 @@ feedparser>=6.0.14
 python-dateutil>=2.9.0.post0
 toml>=0.10.2
 fastembed==0.8.0
-huggingface-hub>=0.20,<2
+huggingface-hub>=2.5.0,<3
 numpy>=1.21
